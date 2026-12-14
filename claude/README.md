@@ -17,6 +17,9 @@ files work differently.
 - `rules/time-zone.md` says I'm on Pacific Time, that a Coder workspace clock runs on UTC,
   and how to tell from my calendar when I'm traveling. A short fact like this works as a
   rules file. The writing rules do not, as the section below explains.
+- `rules/memory-path.md` tells Claude to reach its memory files through
+  `~/.claude/projects/`. The personal and research accounts name the same files through
+  their own directory, and a write through that path stops on a permission prompt.
 - `settings.json` holds user-scope settings. It sets `outputStyle` to the style above. Its
   `permissions.allow` list is a starter set of read-only git commands. Edit the list, or
   empty it. To build a real allowlist from your own transcripts, run
